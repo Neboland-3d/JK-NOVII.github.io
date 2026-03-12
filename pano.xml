@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour start="node3" apprev="18043" appversion="6.1.11">
+  <panorama id="node3">
+    <input leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1500" overlap="1" leveltilesize="510" levelingpitch="0" width="1500" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level predecode="0" height="1500" width="1500" preload="0"/>
+      <level predecode="0" height="750" width="750" preload="0"/>
+      <level predecode="1" height="375" width="375" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="0">
+      <start pan="0" projection="4" fov="70" tilt="0"/>
+      <flyin pan="0" projection="9" fov="170" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fovstereographic="270" fovfisheye="360" fov="120" tilt="90" scaletofit="1"/>
+    </view>
+    <userdata heading="0" copyright="" tags="3dTOUR" latitude="" info="" longitude="" description="" datetime="" title="" source="" nodeid="node3" customnodeid="" comment="" author=""/>
+    <hotspots height="20" wordwrap="1" width="180">
+      <label bordercolor="0x000000" borderalpha="1" backgroundalpha="1" height="20" wordwrap="1" textalpha="1" borderradius="1" width="180" background="1" backgroundcolor="0xffffff" textcolor="0x000000" enabled="1" border="1"/>
+      <polystyle bordercolor="0x0000ff" borderalpha="1" mode="0" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
+      <polyhotspot target="" description="" url="{node4}" title="" id="Poly01">
+        <polystring>-237.43/17.47|-236.89/-39.74|-262.66/-44.59|-263.03/20.81</polystring>
+      </polyhotspot>
+      <polyhotspot target="" description="" url="{node6}" title="" id="Poly02">
+        <polystring>-32.72/15.42|-32.53/-37.51|-58.37/-47.91|-60.05/25.43</polystring>
+      </polyhotspot>
+      <polyhotspot target="" description="" url="{node1}" title="" id="Poly03">
+        <polystring>-343.48/17.33|-343.94/-30.23|-15.93/-30.84|-16.26/17.84</polystring>
+      </polyhotspot>
+    </hotspots>
+    <media/>
+    <transition zoomafterinfov="90" zoomout="0" zoomspeed="2" blendtime="1" zoomfov="20" zoomin="0" zoomafteroutfov="20" zoomoutpause="1" blendcolor="0x000000" enabled="1" softedge="0" type="crossdissolve"/>
+    <animation animsequence="Animation01" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control hideabout="0" lockedmouse="0" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" contextprojections="0" rubberband="0" sensitivity="8" lockedwheel="0" dblclickfullscreen="0" invertwheel="0" simulatemass="1" invertcontrol="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node1">
+    <input leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1500" overlap="1" leveltilesize="510" levelingpitch="0" width="1500" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level predecode="0" height="1500" width="1500" preload="0"/>
+      <level predecode="0" height="750" width="750" preload="0"/>
+      <level predecode="1" height="375" width="375" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="0">
+      <start pan="0" projection="4" fov="70" tilt="0"/>
+      <flyin pan="0" projection="9" fov="170" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fovstereographic="270" fovfisheye="360" fov="120" tilt="90" scaletofit="1"/>
+    </view>
+    <userdata heading="0" copyright="" tags="3dTOUR" latitude="" info="" longitude="" description="" datetime="" title="" source="" nodeid="node1" customnodeid="" comment="" author=""/>
+    <hotspots height="20" wordwrap="1" width="180">
+      <label bordercolor="0x000000" borderalpha="1" backgroundalpha="1" height="20" wordwrap="1" textalpha="1" borderradius="1" width="180" background="1" backgroundcolor="0xffffff" textcolor="0x000000" enabled="1" border="1"/>
+      <polystyle bordercolor="0x0000ff" borderalpha="1" mode="0" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
+      <polyhotspot target="" description="" url="{node2}" title="" id="Poly01">
+        <polystring>-300.51/20.05|-299.83/-43.53|-337.03/-57.95|-340.5/34.66</polystring>
+      </polyhotspot>
+      <polyhotspot target="" description="" url="{node7}" title="" id="Poly02">
+        <polystring>-256.75/20.54|-255.25/-43.98|-295.82/-43|-295.81/20.23</polystring>
+      </polyhotspot>
+      <polyhotspot target="" description="" url="{node5}" title="" id="Poly03">
+        <polystring>-55.85/20.45|-55.3/-43.8|-97.02/-49.73|-98.43/27.21</polystring>
+      </polyhotspot>
+      <polyhotspot target="" description="" url="{node3}" title="" id="Poly04">
+        <polystring>-137.56/29.53|-132.35/-48.11|-216.08/-56.86|-209.62/37.94</polystring>
+      </polyhotspot>
+    </hotspots>
+    <media/>
+    <transition zoomafterinfov="90" zoomout="0" zoomspeed="2" blendtime="1" zoomfov="20" zoomin="0" zoomafteroutfov="20" zoomoutpause="1" blendcolor="0x000000" enabled="1" softedge="0" type="crossdissolve"/>
+    <animation animsequence="Animation01" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control hideabout="0" lockedmouse="0" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" contextprojections="0" rubberband="0" sensitivity="8" lockedwheel="0" dblclickfullscreen="0" invertwheel="0" simulatemass="1" invertcontrol="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node2">
+    <input leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1500" overlap="1" leveltilesize="510" levelingpitch="0" width="1500" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level predecode="0" height="1500" width="1500" preload="0"/>
+      <level predecode="0" height="750" width="750" preload="0"/>
+      <level predecode="1" height="375" width="375" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="0">
+      <start pan="0" projection="4" fov="70" tilt="0"/>
+      <flyin pan="0" projection="9" fov="170" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fovstereographic="270" fovfisheye="360" fov="120" tilt="90" scaletofit="1"/>
+    </view>
+    <userdata heading="0" copyright="" tags="3dTOUR" latitude="" info="" longitude="" description="" datetime="" title="" source="" nodeid="node2" customnodeid="" comment="" author=""/>
+    <hotspots height="20" wordwrap="1" width="180">
+      <label bordercolor="0x000000" borderalpha="1" backgroundalpha="1" height="20" wordwrap="1" textalpha="1" borderradius="1" width="180" background="1" backgroundcolor="0xffffff" textcolor="0x000000" enabled="1" border="1"/>
+      <polystyle bordercolor="0x0000ff" borderalpha="1" mode="0" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
+      <polyhotspot target="" description="" url="{node1}" title="" id="Poly01">
+        <polystring>-179.1/15.36|-178.87/-34.69|-207.55/-32.18|-206.5/15.49</polystring>
+      </polyhotspot>
+    </hotspots>
+    <media/>
+    <transition zoomafterinfov="90" zoomout="0" zoomspeed="2" blendtime="1" zoomfov="20" zoomin="0" zoomafteroutfov="20" zoomoutpause="1" blendcolor="0x000000" enabled="1" softedge="0" type="crossdissolve"/>
+    <animation animsequence="Animation01" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control hideabout="0" lockedmouse="0" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" contextprojections="0" rubberband="0" sensitivity="8" lockedwheel="0" dblclickfullscreen="0" invertwheel="0" simulatemass="1" invertcontrol="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node4">
+    <input leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1500" overlap="1" leveltilesize="510" levelingpitch="0" width="1500" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level predecode="0" height="1500" width="1500" preload="0"/>
+      <level predecode="0" height="750" width="750" preload="0"/>
+      <level predecode="1" height="375" width="375" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="0">
+      <start pan="0" projection="4" fov="70" tilt="0"/>
+      <flyin pan="0" projection="9" fov="170" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fovstereographic="270" fovfisheye="360" fov="120" tilt="90" scaletofit="1"/>
+    </view>
+    <userdata heading="0" copyright="" tags="3dTOUR" latitude="" info="" longitude="" description="" datetime="" title="" source="" nodeid="node4" customnodeid="" comment="" author=""/>
+    <hotspots height="20" wordwrap="1" width="180">
+      <label bordercolor="0x000000" borderalpha="1" backgroundalpha="1" height="20" wordwrap="1" textalpha="1" borderradius="1" width="180" background="1" backgroundcolor="0xffffff" textcolor="0x000000" enabled="1" border="1"/>
+      <polystyle bordercolor="0x0000ff" borderalpha="1" mode="0" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
+      <polyhotspot target="" description="" url="{node3}" title="" id="Poly01">
+        <polystring>-88.96/15.18|-88.32/-34.15|-111.51/-32.1|-110.72/15.12</polystring>
+      </polyhotspot>
+    </hotspots>
+    <media/>
+    <transition zoomafterinfov="90" zoomout="0" zoomspeed="2" blendtime="1" zoomfov="20" zoomin="0" zoomafteroutfov="20" zoomoutpause="1" blendcolor="0x000000" enabled="1" softedge="0" type="crossdissolve"/>
+    <animation animsequence="Animation01" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control hideabout="0" lockedmouse="0" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" contextprojections="0" rubberband="0" sensitivity="8" lockedwheel="0" dblclickfullscreen="0" invertwheel="0" simulatemass="1" invertcontrol="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node5">
+    <input leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1500" overlap="1" leveltilesize="510" levelingpitch="0" width="1500" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level predecode="0" height="1500" width="1500" preload="0"/>
+      <level predecode="0" height="750" width="750" preload="0"/>
+      <level predecode="1" height="375" width="375" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="0">
+      <start pan="0" projection="4" fov="70" tilt="0"/>
+      <flyin pan="0" projection="9" fov="170" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fovstereographic="270" fovfisheye="360" fov="120" tilt="90" scaletofit="1"/>
+    </view>
+    <userdata heading="0" copyright="" tags="3dTOUR" latitude="" info="" longitude="" description="" datetime="" title="" source="" nodeid="node5" customnodeid="" comment="" author=""/>
+    <hotspots height="20" wordwrap="1" width="180">
+      <label bordercolor="0x000000" borderalpha="1" backgroundalpha="1" height="20" wordwrap="1" textalpha="1" borderradius="1" width="180" background="1" backgroundcolor="0xffffff" textcolor="0x000000" enabled="1" border="1"/>
+      <polystyle bordercolor="0x0000ff" borderalpha="1" mode="0" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
+      <polyhotspot target="" description="" url="{node1}" title="" id="Poly01">
+        <polystring>-265.63/25.82|-267.63/-50.64|-310.48/-43.52|-305.34/26.22</polystring>
+      </polyhotspot>
+    </hotspots>
+    <media/>
+    <transition zoomafterinfov="90" zoomout="0" zoomspeed="2" blendtime="1" zoomfov="20" zoomin="0" zoomafteroutfov="20" zoomoutpause="1" blendcolor="0x000000" enabled="1" softedge="0" type="crossdissolve"/>
+    <animation animsequence="Animation01" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control hideabout="0" lockedmouse="0" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" contextprojections="0" rubberband="0" sensitivity="8" lockedwheel="0" dblclickfullscreen="0" invertwheel="0" simulatemass="1" invertcontrol="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node6">
+    <input leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1500" overlap="1" leveltilesize="510" levelingpitch="0" width="1500" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level predecode="0" height="1500" width="1500" preload="0"/>
+      <level predecode="0" height="750" width="750" preload="0"/>
+      <level predecode="1" height="375" width="375" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="0">
+      <start pan="0" projection="4" fov="70" tilt="0"/>
+      <flyin pan="0" projection="9" fov="170" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fovstereographic="270" fovfisheye="360" fov="120" tilt="90" scaletofit="1"/>
+    </view>
+    <userdata heading="0" copyright="" tags="3dTOUR" latitude="" info="" longitude="" description="" datetime="" title="" source="" nodeid="node6" customnodeid="" comment="" author=""/>
+    <hotspots height="20" wordwrap="1" width="180">
+      <label bordercolor="0x000000" borderalpha="1" backgroundalpha="1" height="20" wordwrap="1" textalpha="1" borderradius="1" width="180" background="1" backgroundcolor="0xffffff" textcolor="0x000000" enabled="1" border="1"/>
+      <polystyle bordercolor="0x0000ff" borderalpha="1" mode="0" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
+      <polyhotspot target="" description="" url="{node3}" title="" id="Poly01">
+        <polystring>-254.39/30.59|-254.98/-57.74|-307.93/-53.57|-304.82/30.61</polystring>
+      </polyhotspot>
+    </hotspots>
+    <media/>
+    <transition zoomafterinfov="90" zoomout="0" zoomspeed="2" blendtime="1" zoomfov="20" zoomin="0" zoomafteroutfov="20" zoomoutpause="1" blendcolor="0x000000" enabled="1" softedge="0" type="crossdissolve"/>
+    <animation animsequence="Animation01" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control hideabout="0" lockedmouse="0" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" contextprojections="0" rubberband="0" sensitivity="8" lockedwheel="0" dblclickfullscreen="0" invertwheel="0" simulatemass="1" invertcontrol="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node7">
+    <input leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" height="1500" overlap="1" leveltilesize="510" levelingpitch="0" width="1500" levelbias="0.400" levelbiashidpi="1.000" levelingroll="0">
+      <level predecode="0" height="1500" width="1500" preload="0"/>
+      <level predecode="0" height="750" width="750" preload="0"/>
+      <level predecode="1" height="375" width="375" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="0">
+      <start pan="0" projection="4" fov="70" tilt="0"/>
+      <flyin pan="0" projection="9" fov="170" tilt="-90"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" fovstereographic="270" fovfisheye="360" fov="120" tilt="90" scaletofit="1"/>
+    </view>
+    <userdata heading="0" copyright="" tags="3dTOUR" latitude="" info="" longitude="" description="" datetime="" title="" source="" nodeid="node7" customnodeid="" comment="" author=""/>
+    <hotspots height="20" wordwrap="1" width="180">
+      <label bordercolor="0x000000" borderalpha="1" backgroundalpha="1" height="20" wordwrap="1" textalpha="1" borderradius="1" width="180" background="1" backgroundcolor="0xffffff" textcolor="0x000000" enabled="1" border="1"/>
+      <polystyle bordercolor="0x0000ff" borderalpha="1" mode="0" backgroundalpha="0.25098" handcursor="1" backgroundcolor="0x0000ff"/>
+      <polyhotspot target="" description="" url="{node1}" title="" id="Poly01">
+        <polystring>-136.68/17.95|-137.52/-38.59|-159.07/-26.96|-156.18/16.32</polystring>
+      </polyhotspot>
+    </hotspots>
+    <media/>
+    <transition zoomafterinfov="90" zoomout="0" zoomspeed="2" blendtime="1" zoomfov="20" zoomin="0" zoomafteroutfov="20" zoomoutpause="1" blendcolor="0x000000" enabled="1" softedge="0" type="crossdissolve"/>
+    <animation animsequence="Animation01" useinautorotation="0" syncanimationwithvideo="0"/>
+    <control hideabout="0" lockedmouse="0" lockedkeyboard="0" speedwheel="1" lockedkeyboardzoom="0" contextprojections="0" rubberband="0" sensitivity="8" lockedwheel="0" dblclickfullscreen="0" invertwheel="0" simulatemass="1" invertcontrol="1" contextfullscreen="1"/>
+  </panorama>
+  <masternode>
+    <userdata heading="0" copyright="" tags="" latitude="" info="" longitude="" description="" datetime="" title="" source="" nodeid="master" customnodeid="" comment="" author=""/>
+  </masternode>
+</tour>
